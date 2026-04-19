@@ -161,6 +161,42 @@ def plot_timeline(analysis_results, save_path):
     print(f"Saved: {save_path}")
 
 
+def plot_indicator_trend(analysis_results, save_path):
+    indicator_dist = analysis_results.get('indicator_distribution', {})
+    
+    if not indicator_dist:
+        print(f"No indicator data, skip: {save_path}")
+        return
+    
+    indicators = list(indicator_dist.keys())
+    counts = list(indicator_dist.values())
+    
+    indicators = indicators[:12]
+    counts = counts[:12]
+    
+    fig, ax = plt.subplots(figsize=(10, 6))
+    bars = ax.barh(range(len(indicators)), counts, color='#3498db', edgecolor='white')
+    
+    for bar, count in zip(bars, counts):
+        width = bar.get_width()
+        ax.annotate(f'{count}',
+                    xy=(width, bar.get_y() + bar.get_height()/2),
+                    xytext=(3, 0),
+                    textcoords="offset points",
+                    ha='left', va='center',
+                    fontsize=10)
+    
+    ax.set_yticks(range(len(indicators)))
+    ax.set_yticklabels(indicators, fontsize=9)
+    ax.set_xlabel('Mentions Count', fontsize=11)
+    ax.set_title('Key Indicators Distribution\n(USD Index, Gold Price, Interest Rate, etc.)', fontsize=13, fontweight='bold')
+    ax.invert_yaxis()
+    plt.tight_layout()
+    plt.savefig(save_path, dpi=150, bbox_inches='tight')
+    plt.close()
+    print(f"Saved: {save_path}")
+
+
 def plot_top_events(analysis_results, save_path):
     events = analysis_results['events'][:10]
 
@@ -199,6 +235,7 @@ def main():
     plot_event_type_pie(analysis_results, os.path.join(CHARTS_DIR, 'event_type_pie.png'))
     plot_country_distribution(analysis_results, os.path.join(CHARTS_DIR, 'country_distribution.png'))
     plot_timeline(analysis_results, os.path.join(CHARTS_DIR, 'timeline.png'))
+    plot_indicator_trend(analysis_results, os.path.join(CHARTS_DIR, 'indicator_trend.png'))
     plot_top_events(analysis_results, os.path.join(CHARTS_DIR, 'top_events.png'))
 
     print("Visualization complete!")
