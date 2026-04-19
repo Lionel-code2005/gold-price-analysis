@@ -1,0 +1,249 @@
+[
+  {
+    "news_id": "1",
+    "title": "2025年多次刷新历史纪录，金价将走向何方？",
+    "content": "2025年，国际金价表现强势，年内涨幅接近70%，创下自1979年石油危机以来年度最大涨幅。受国际金价影响，国内金价同样上涨明显，黄金饰品价格年内从每克800元左右上涨至每克1360元左右。美联储进入降息周期，美元走弱降低了黄金的持有成本。同时美国纸币超发，美国联邦政府债务规模突破38万亿美元，投资者对美元资产信心下降，黄金作为非主权资产的避风港价值凸显。地缘政治风险加剧与全球经济不确定性上升是推升黄金价格的重要因素。2025年美国发动关税战、俄乌冲突陷入僵局、中东局势持续动荡，叠加美国政府停摆、欧洲经济不振等问题，市场避险情绪显著升温。",
+    "source": "新浪财经",
+    "pub_time": "2026-01-10",
+    "url": "https://finance.sina.com.cn/roll/2026-01-10/doc-inhfuvqr2049605.shtml",
+    "event_type": "地缘政治",
+    "country": "USA/Russia/Middle East",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格"
+    ],
+    "impact_mechanism": "地缘政治风险加剧→市场避险情绪升温→黄金作为避风港需求增加→金价上涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "2",
+    "title": "现货黄金2025年涨超60% 现货白银全年涨约148%",
+    "content": "现货黄金2025年累涨超64%，现货白银2025年累涨约148%。国际金银均创1979年以来最大年度涨幅。COMEX黄金期货全年累涨约55%，现货黄金全年累涨超64%。",
+    "source": "新浪财经",
+    "pub_time": "2026-01-01",
+    "url": "https://finance.sina.com.cn/stock/usstock/c/2026-01-01/doc-inhetyxw3260194.shtml",
+    "event_type": "市场情绪",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格",
+      "现货黄金",
+      "现货白银"
+    ],
+    "impact_mechanism": "市场对黄金的强烈需求和投资热情推动金价上涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "3",
+    "title": "历史新高！国际金价每盎司超4200美元",
+    "content": "15日，纽约商品交易所黄金期货市场交投最活跃的2025年12月黄金期价一度超过每盎司4200美元，创历史新高。数据显示，国际金价今年以来的涨幅已超过50%。黄金是典型的避险资产。分析认为，美国政府停摆、法国政局动荡、美日等国的经济隐忧以及持续的地缘冲突等多重因素叠加，共同推动了市场对黄金的避险需求。",
+    "source": "新浪财经",
+    "pub_time": "2025-10-15",
+    "url": "https://finance.sina.com.cn/roll/2025-10-15/doc-inftymnp8097889.shtml",
+    "event_type": "地缘政治",
+    "country": "USA/France",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格"
+    ],
+    "impact_mechanism": "地缘冲突和政局动荡→市场避险需求上升→黄金价格涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "4",
+    "title": "黄金创历史新高！中国金龙指数大涨",
+    "content": "国际贵金属期货普遍收涨，COMEX黄金期货主力合约涨1.42%，COMEX白银期货主力合约涨0.97%；现货黄金盘中刷新历史新高，至3834.12美元/盎司，收盘涨近2%。美政府面临停摆倒计时，两党依旧争论难休。",
+    "source": "新浪财经",
+    "pub_time": "2025-09-30",
+    "url": "https://finance.sina.com.cn/jjxw/2025-09-30/doc-infsfmit7810899.shtml",
+    "event_type": "市场情绪",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格",
+      "COMEX黄金期货"
+    ],
+    "impact_mechanism": "市场对美政府停摆的担忧加剧，推动投资者转向避险资产，导致黄金价格上涨。",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "5",
+    "title": "今日金价黄金报价（2025/10/05）",
+    "content": "2025年9月29日至10月5日当周，现货黄金价格累计上涨超过100美元，涨幅达3.4%，最高触及3896.6美元/盎司，刷新历史新高纪录，实现连续第七周上涨。市场避险情绪（美国政府停摆、地缘紧张局势）与美联储进一步降息预期共同推高金价。",
+    "source": "新浪财经",
+    "pub_time": "2025-10-05",
+    "url": "https://finance.sina.com.cn/roll/2025-10-05/doc-infsvsep3452190.shtml",
+    "event_type": "市场情绪",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格"
+    ],
+    "impact_mechanism": "市场避险情绪（美国政府停摆、地缘紧张局势）→ 推高金价",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "6",
+    "title": "今日黄金价格行情（2025/12/05）",
+    "content": "今日各大金店黄金价格对比：水贝黄金1104元/克，周大福1328元/克，老凤祥1325元/克。",
+    "source": "新浪财经",
+    "pub_time": "2025-12-05",
+    "url": "https://finance.sina.com.cn/roll/2025-12-05/doc-infztine9999275.shtml",
+    "event_type": "其他",
+    "country": "China",
+    "impact_direction": "中性",
+    "impact_level": "低",
+    "related_indicators": "黄金价格",
+    "impact_mechanism": "无直接因果关系，仅反映当日黄金价格变动情况",
+    "confidence": 0.9
+  },
+  {
+    "news_id": "7",
+    "title": "现货白银2025年涨近150%",
+    "content": "现货白银2025年涨近150%，现货黄金累涨超64%，中国金龙指数全年累涨11.33%。美联储降息大消息。",
+    "source": "新浪财经",
+    "pub_time": "2026-01-01",
+    "url": "https://finance.sina.com.cn/roll/2026-01-01/doc-inhetyxx4805789.shtml",
+    "event_type": "货币政策",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "利率",
+      "黄金价格"
+    ],
+    "impact_mechanism": "美联储降息→美元指数下跌→金价上涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "8",
+    "title": "Gold hits record high on safe-haven demand, Fed rate-cut bets",
+    "content": "Gold prices surged to a record high in early Asian trading on Friday, buoyed by safe-haven demand and rising expectations of further interest rate cuts by the U.S. Federal Reserve. Spot gold rose 0.5% to $4,501.44 per ounce by 0209 GMT, after touching a record peak of $4,530.60 earlier in the session.",
+    "source": "Reuters",
+    "pub_time": "2025-12-26",
+    "url": "https://www.reuters.com/world/india/gold-hits-record-high-safe-haven-demand-fed-rate-cut-bets-2025-12-26/",
+    "event_type": "货币政策",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "利率",
+      "黄金价格"
+    ],
+    "impact_mechanism": "利率预期下降→美元走弱→黄金涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "9",
+    "title": "Gold extends record run, breaks above $3,400/oz",
+    "content": "Gold surged above $3,400 to a record high on Monday, as the dollar weakened and uncertainty over the economic impact of U.S.-China trade tensions spurred demand for safe-haven bullion. Spot gold rose 2.7% to $3,417.62 an ounce. The dollar tumbled to its lowest level in three years as investor confidence in the U.S. economy took another hit over President Donald Trump's comments about Federal Reserve chairman Jerome Powell.",
+    "source": "Reuters",
+    "pub_time": "2025-04-21",
+    "url": "https://www.reuters.com/markets/commodities/gold-soars-record-high-trade-war-concerns-weaker-dollar-2025-04-21/",
+    "event_type": "市场情绪",
+    "country": "USA/China",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "美元指数",
+      "黄金价格"
+    ],
+    "impact_mechanism": "美元跌→黄金涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "10",
+    "title": "Gold sprints to record above $3,100/oz",
+    "content": "Gold prices extended their stellar run on Monday, topping $3,100 per ounce to hit another record high, as uncertainty around tariffs that would stoke inflation and hinder economic growth lifted safe-haven demand and kept bullion on course for its strongest quarter since 1986. Spot gold rose 1% to $3,116.94 per ounce, having hit a record of $3,128.06 earlier.",
+    "source": "Reuters",
+    "pub_time": "2025-03-31",
+    "url": "https://www.reuters.com/markets/commodities/trade-war-woes-propel-gold-record-highs-2025-03-31/",
+    "event_type": "市场情绪",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格",
+      "通胀率"
+    ],
+    "impact_mechanism": "通胀预期上升→避险需求增加→黄金价格上涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "11",
+    "title": "Gold soars to record high after Fed holds rates",
+    "content": "Gold prices soared to an all-time high on Wednesday, following remarks from Fed Chair Jerome Powell and as the U.S. Federal Reserve held interest rates steady as anticipated, but signaled a possible reduction in borrowing costs by half a percentage point by the end of this year. Spot gold rose 0.5% to $3,047.80 per ounce, after hitting an all-time high of $3,051.99.",
+    "source": "Reuters",
+    "pub_time": "2025-03-19",
+    "url": "https://www.reuters.com/markets/commodities/gold-hovers-near-record-high-safe-haven-demand-fed-decision-focus-2025-03-19/",
+    "event_type": "货币政策",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "利率",
+      "黄金价格"
+    ],
+    "impact_mechanism": "利率保持稳定→市场预期未来降息→美元走弱→黄金涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "12",
+    "title": "Gold zooms past $3,300/oz as investors seek shelter from tariff war",
+    "content": "Gold prices extended their record run on Wednesday to breach $3,300 per ounce, as a weaker dollar and escalating U.S.-China trade tensions pushed investors towards the safe-haven asset. Spot gold climbed 3.1% to $3,327.97 an ounce after hitting a record high of $3,332.89. Gold remains heavily supported by a broadly weaker dollar, uncertainty around tariff announcements and fears about a global recession.",
+    "source": "Reuters",
+    "pub_time": "2025-04-16",
+    "url": "https://www.reuters.com/markets/commodities/safe-haven-gold-hits-record-high-weaker-dollar-trade-war-concerns-2025-04-16/",
+    "event_type": "地缘政治",
+    "country": "USA/China",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "美元指数",
+      "黄金价格"
+    ],
+    "impact_mechanism": "美元跌→黄金涨；贸易紧张→避险需求增加→黄金涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "13",
+    "title": "Annual gold price forecast tops $3,000 for first time: Reuters poll",
+    "content": "Analysts in a quarterly Reuters poll have forecast an average annual gold price above $3,000 for the first time, with global trade friction and a swing away from the U.S. dollar powering demand. The poll of 29 analysts returned a median forecast of $3,065 per troy ounce of gold for this year, up from $2,756 predicted in a poll three months ago.",
+    "source": "Reuters",
+    "pub_time": "2025-04-30",
+    "url": "https://www.reuters.com/markets/commodities/annual-gold-price-forecast-tops-3000-first-time-2025-04-30/",
+    "event_type": "市场情绪",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格",
+      "美元指数"
+    ],
+    "impact_mechanism": "美元走弱→黄金需求增加→黄金价格上涨",
+    "confidence": 0.95
+  },
+  {
+    "news_id": "14",
+    "title": "Gold rebounds, poised to cap off best year in over four decades",
+    "content": "Precious metals rebounded on Tuesday, after falling sharply in the previous session, as the market refocused on geopolitical and economic risks, reigniting gold's rally to cap its best year since 1979. Spot gold rose 0.8% to $4,364.70 per ounce. Gold has surged 66% in 2025, propelled by interest rate easing, geopolitical flashpoints, robust central bank purchases and flows into bullion-backed ETFs.",
+    "source": "Reuters",
+    "pub_time": "2025-12-30",
+    "url": "https://www.reuters.com/world/india/gold-bounces-back-two-week-low-silver-recovers-2025-12-30/",
+    "event_type": "地缘政治",
+    "country": "USA",
+    "impact_direction": "利多",
+    "impact_level": "高",
+    "related_indicators": [
+      "黄金价格",
+      "黄金ETF"
+    ],
+    "impact_mechanism": "地缘政治风险上升→投资者寻求避险资产→黄金价格上涨",
+    "confidence": 0.95
+  }
+]
