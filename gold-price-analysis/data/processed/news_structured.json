@@ -10,9 +10,7 @@
     "country": "USA/Russia/Middle East",
     "impact_direction": "利多",
     "impact_level": "高",
-    "related_indicators": [
-      "黄金价格"
-    ],
+    "related_indicators": "黄金价格",
     "impact_mechanism": "地缘政治风险加剧→市场避险情绪升温→黄金作为避风港需求增加→金价上涨",
     "confidence": 0.95
   },
@@ -32,7 +30,7 @@
       "现货黄金",
       "现货白银"
     ],
-    "impact_mechanism": "市场对黄金的强烈需求和投资热情推动金价上涨",
+    "impact_mechanism": "市场对黄金的强劲需求和乐观预期推动金价上涨",
     "confidence": 0.95
   },
   {
@@ -46,10 +44,8 @@
     "country": "USA/France",
     "impact_direction": "利多",
     "impact_level": "高",
-    "related_indicators": [
-      "黄金价格"
-    ],
-    "impact_mechanism": "地缘冲突和政局动荡→市场避险需求上升→黄金价格涨",
+    "related_indicators": "黄金价格",
+    "impact_mechanism": "地缘冲突和政治动荡→市场避险需求上升→黄金价格上涨",
     "confidence": 0.95
   },
   {
@@ -67,7 +63,7 @@
       "黄金价格",
       "COMEX黄金期货"
     ],
-    "impact_mechanism": "市场对美政府停摆的担忧加剧，推动投资者转向避险资产，导致黄金价格上涨。",
+    "impact_mechanism": "市场对美政府停摆的担忧加剧→避险需求上升→金价上涨",
     "confidence": 0.95
   },
   {
@@ -84,7 +80,7 @@
     "related_indicators": [
       "黄金价格"
     ],
-    "impact_mechanism": "市场避险情绪（美国政府停摆、地缘紧张局势）→ 推高金价",
+    "impact_mechanism": "市场避险情绪上升→金价上涨",
     "confidence": 0.95
   },
   {
@@ -99,8 +95,8 @@
     "impact_direction": "中性",
     "impact_level": "低",
     "related_indicators": "黄金价格",
-    "impact_mechanism": "无直接因果关系，仅反映当日黄金价格变动情况",
-    "confidence": 0.9
+    "impact_mechanism": "无直接经济或政策因素影响，仅反映当日市场报价情况",
+    "confidence": 0.8
   },
   {
     "news_id": "7",
@@ -135,7 +131,7 @@
       "利率",
       "黄金价格"
     ],
-    "impact_mechanism": "利率预期下降→美元走弱→黄金涨",
+    "impact_mechanism": "美联储降息预期上升→美元走弱→黄金涨",
     "confidence": 0.95
   },
   {
@@ -200,14 +196,11 @@
     "pub_time": "2025-04-16",
     "url": "https://www.reuters.com/markets/commodities/safe-haven-gold-hits-record-high-weaker-dollar-trade-war-concerns-2025-04-16/",
     "event_type": "地缘政治",
-    "country": "USA/China",
+    "country": "USA,China",
     "impact_direction": "利多",
     "impact_level": "高",
-    "related_indicators": [
-      "美元指数",
-      "黄金价格"
-    ],
-    "impact_mechanism": "美元跌→黄金涨；贸易紧张→避险需求增加→黄金涨",
+    "related_indicators": "美元指数,黄金价格",
+    "impact_mechanism": "美元跌→黄金涨",
     "confidence": 0.95
   },
   {
@@ -222,10 +215,10 @@
     "impact_direction": "利多",
     "impact_level": "高",
     "related_indicators": [
-      "黄金价格",
-      "美元指数"
+      "美元指数",
+      "黄金价格"
     ],
-    "impact_mechanism": "美元走弱→黄金需求增加→黄金价格上涨",
+    "impact_mechanism": "美元跌→黄金涨",
     "confidence": 0.95
   },
   {
@@ -243,7 +236,7 @@
       "黄金价格",
       "黄金ETF"
     ],
-    "impact_mechanism": "地缘政治风险上升→投资者寻求避险资产→黄金价格上涨",
+    "impact_mechanism": "地缘政治风险上升→黄金需求增加→黄金价格上涨",
     "confidence": 0.95
   }
 ]

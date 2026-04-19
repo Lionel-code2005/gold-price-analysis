@@ -11,93 +11,33 @@
     "货币政策": 3
   },
   "country_distribution": {
-    "USA": 13,
+    "USA": 12,
     "Russia": 1,
     "Middle East": 1,
     "France": 1,
-    "China": 3
+    "China": 2,
+    "USA,China": 1
   },
   "indicator_distribution": {
-    "黄金价格": 13,
+    "黄": 4,
+    "金": 4,
+    "价": 4,
+    "格": 4,
+    "黄金价格": 10,
     "现货黄金": 1,
     "现货白银": 1,
     "COMEX黄金期货": 1,
-    "黄": 1,
-    "金": 1,
-    "价": 1,
-    "格": 1,
     "利率": 3,
-    "美元指数": 3,
+    "美元指数": 2,
     "通胀率": 1,
+    "美": 1,
+    "元": 1,
+    "指": 1,
+    "数": 1,
+    ",": 1,
     "黄金ETF": 1
   },
   "events": [
-    {
-      "news_id": "1",
-      "title": "2025年多次刷新历史纪录，金价将走向何方？",
-      "source": "新浪财经",
-      "pub_time": "2026-01-10",
-      "event_type": "地缘政治",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "地缘政治风险加剧→市场避险情绪升温→黄金作为避风港需求增加→金价上涨",
-      "impact_score": 1.0
-    },
-    {
-      "news_id": "2",
-      "title": "现货黄金2025年涨超60% 现货白银全年涨约148%",
-      "source": "新浪财经",
-      "pub_time": "2026-01-01",
-      "event_type": "市场情绪",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "市场对黄金的强烈需求和投资热情推动金价上涨",
-      "impact_score": 1.0
-    },
-    {
-      "news_id": "3",
-      "title": "历史新高！国际金价每盎司超4200美元",
-      "source": "新浪财经",
-      "pub_time": "2025-10-15",
-      "event_type": "地缘政治",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "地缘冲突和政局动荡→市场避险需求上升→黄金价格涨",
-      "impact_score": 1.0
-    },
-    {
-      "news_id": "4",
-      "title": "黄金创历史新高！中国金龙指数大涨",
-      "source": "新浪财经",
-      "pub_time": "2025-09-30",
-      "event_type": "市场情绪",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "市场对美政府停摆的担忧加剧，推动投资者转向避险资产，导致黄金价格上涨。",
-      "impact_score": 1.0
-    },
-    {
-      "news_id": "5",
-      "title": "今日金价黄金报价（2025/10/05）",
-      "source": "新浪财经",
-      "pub_time": "2025-10-05",
-      "event_type": "市场情绪",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "市场避险情绪（美国政府停摆、地缘紧张局势）→ 推高金价",
-      "impact_score": 1.0
-    },
-    {
-      "news_id": "7",
-      "title": "现货白银2025年涨近150%",
-      "source": "新浪财经",
-      "pub_time": "2026-01-01",
-      "event_type": "货币政策",
-      "impact_direction": "利多",
-      "impact_level": "高",
-      "impact_mechanism": "美联储降息→美元指数下跌→金价上涨",
-      "impact_score": 1.0
-    },
     {
       "news_id": "8",
       "title": "Gold hits record high on safe-haven demand, Fed rate-cut bets",
@@ -106,8 +46,8 @@
       "event_type": "货币政策",
       "impact_direction": "利多",
       "impact_level": "高",
-      "impact_mechanism": "利率预期下降→美元走弱→黄金涨",
-      "impact_score": 1.0
+      "impact_mechanism": "美联储降息预期上升→美元走弱→黄金涨",
+      "impact_score": 1.2
     },
     {
       "news_id": "9",
@@ -118,7 +58,7 @@
       "impact_direction": "利多",
       "impact_level": "高",
       "impact_mechanism": "美元跌→黄金涨",
-      "impact_score": 1.0
+      "impact_score": 1.2
     },
     {
       "news_id": "10",
@@ -129,7 +69,7 @@
       "impact_direction": "利多",
       "impact_level": "高",
       "impact_mechanism": "通胀预期上升→避险需求增加→黄金价格上涨",
-      "impact_score": 1.0
+      "impact_score": 1.2
     },
     {
       "news_id": "11",
@@ -140,7 +80,7 @@
       "impact_direction": "利多",
       "impact_level": "高",
       "impact_mechanism": "利率保持稳定→市场预期未来降息→美元走弱→黄金涨",
-      "impact_score": 1.0
+      "impact_score": 1.2
     },
     {
       "news_id": "12",
@@ -150,8 +90,8 @@
       "event_type": "地缘政治",
       "impact_direction": "利多",
       "impact_level": "高",
-      "impact_mechanism": "美元跌→黄金涨；贸易紧张→避险需求增加→黄金涨",
-      "impact_score": 1.0
+      "impact_mechanism": "美元跌→黄金涨",
+      "impact_score": 1.2
     },
     {
       "news_id": "13",
@@ -161,8 +101,8 @@
       "event_type": "市场情绪",
       "impact_direction": "利多",
       "impact_level": "高",
-      "impact_mechanism": "美元走弱→黄金需求增加→黄金价格上涨",
-      "impact_score": 1.0
+      "impact_mechanism": "美元跌→黄金涨",
+      "impact_score": 1.2
     },
     {
       "news_id": "14",
@@ -172,8 +112,74 @@
       "event_type": "地缘政治",
       "impact_direction": "利多",
       "impact_level": "高",
-      "impact_mechanism": "地缘政治风险上升→投资者寻求避险资产→黄金价格上涨",
-      "impact_score": 1.0
+      "impact_mechanism": "地缘政治风险上升→黄金需求增加→黄金价格上涨",
+      "impact_score": 1.2
+    },
+    {
+      "news_id": "1",
+      "title": "2025年多次刷新历史纪录，金价将走向何方？",
+      "source": "新浪财经",
+      "pub_time": "2026-01-10",
+      "event_type": "地缘政治",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "地缘政治风险加剧→市场避险情绪升温→黄金作为避风港需求增加→金价上涨",
+      "impact_score": 1.05
+    },
+    {
+      "news_id": "2",
+      "title": "现货黄金2025年涨超60% 现货白银全年涨约148%",
+      "source": "新浪财经",
+      "pub_time": "2026-01-01",
+      "event_type": "市场情绪",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "市场对黄金的强劲需求和乐观预期推动金价上涨",
+      "impact_score": 1.05
+    },
+    {
+      "news_id": "3",
+      "title": "历史新高！国际金价每盎司超4200美元",
+      "source": "新浪财经",
+      "pub_time": "2025-10-15",
+      "event_type": "地缘政治",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "地缘冲突和政治动荡→市场避险需求上升→黄金价格上涨",
+      "impact_score": 1.05
+    },
+    {
+      "news_id": "4",
+      "title": "黄金创历史新高！中国金龙指数大涨",
+      "source": "新浪财经",
+      "pub_time": "2025-09-30",
+      "event_type": "市场情绪",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "市场对美政府停摆的担忧加剧→避险需求上升→金价上涨",
+      "impact_score": 1.05
+    },
+    {
+      "news_id": "5",
+      "title": "今日金价黄金报价（2025/10/05）",
+      "source": "新浪财经",
+      "pub_time": "2025-10-05",
+      "event_type": "市场情绪",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "市场避险情绪上升→金价上涨",
+      "impact_score": 1.05
+    },
+    {
+      "news_id": "7",
+      "title": "现货白银2025年涨近150%",
+      "source": "新浪财经",
+      "pub_time": "2026-01-01",
+      "event_type": "货币政策",
+      "impact_direction": "利多",
+      "impact_level": "高",
+      "impact_mechanism": "美联储降息→美元指数下跌→金价上涨",
+      "impact_score": 1.05
     },
     {
       "news_id": "6",
@@ -183,8 +189,8 @@
       "event_type": "其他",
       "impact_direction": "中性",
       "impact_level": "低",
-      "impact_mechanism": "无直接因果关系，仅反映当日黄金价格变动情况",
-      "impact_score": 0.0
+      "impact_mechanism": "无直接经济或政策因素影响，仅反映当日市场报价情况",
+      "impact_score": 0.02
     }
   ]
 }

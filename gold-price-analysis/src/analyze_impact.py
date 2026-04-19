@@ -18,11 +18,25 @@ def load_structured_data():
 def calculate_impact_score(item):
     direction_score = {"利多": 1, "利空": -1, "中性": 0}
     level_score = {"高": 1.0, "中": 0.6, "低": 0.3}
+    
+    source_bonus = {"Reuters": 0.15, "路透": 0.15, "彭博": 0.15, "Bloomberg": 0.15}
 
     dir_val = direction_score.get(item.get("impact_direction"), 0)
     level_val = level_score.get(item.get("impact_level"), 0.5)
-
-    return dir_val * level_val
+    
+    base_score = dir_val * level_val
+    
+    source = item.get("source", "")
+    bonus = 0
+    for src, b in source_bonus.items():
+        if src.lower() in source.lower():
+            bonus = b
+            break
+    
+    confidence = item.get("confidence", 0.7)
+    confidence_bonus = (confidence - 0.7) * 0.2
+    
+    return round(base_score + bonus + confidence_bonus, 2)
 
 
 def analyze_impact(structured_data):
