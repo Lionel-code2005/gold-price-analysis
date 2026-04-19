@@ -171,13 +171,24 @@ def plot_indicator_trend(analysis_results, save_path):
     indicators = list(indicator_dist.keys())
     counts = list(indicator_dist.values())
     
-    indicators = indicators[:12]
-    counts = counts[:12]
+    filtered = []
+    filtered_counts = []
+    for ind, cnt in zip(indicators, counts):
+        if len(ind) > 1:
+            filtered.append(ind)
+            filtered_counts.append(cnt)
+    
+    if not filtered:
+        print(f"No valid indicator data, skip: {save_path}")
+        return
+    
+    filtered = filtered[:12]
+    filtered_counts = filtered_counts[:12]
     
     fig, ax = plt.subplots(figsize=(10, 6))
-    bars = ax.barh(range(len(indicators)), counts, color='#3498db', edgecolor='white')
+    bars = ax.barh(range(len(filtered)), filtered_counts, color='#3498db', edgecolor='white')
     
-    for bar, count in zip(bars, counts):
+    for bar, count in zip(bars, filtered_counts):
         width = bar.get_width()
         ax.annotate(f'{count}',
                     xy=(width, bar.get_y() + bar.get_height()/2),
@@ -186,8 +197,8 @@ def plot_indicator_trend(analysis_results, save_path):
                     ha='left', va='center',
                     fontsize=10)
     
-    ax.set_yticks(range(len(indicators)))
-    ax.set_yticklabels(indicators, fontsize=9)
+    ax.set_yticks(range(len(filtered)))
+    ax.set_yticklabels(filtered, fontsize=9)
     ax.set_xlabel('Mentions Count', fontsize=11)
     ax.set_title('Key Indicators Distribution\n(USD Index, Gold Price, Interest Rate, etc.)', fontsize=13, fontweight='bold')
     ax.invert_yaxis()
@@ -203,19 +214,35 @@ def plot_top_events(analysis_results, save_path):
     if not events:
         return
 
-    titles = [e['title'][:25] + '...' if len(e['title']) > 25 else e['title'] for e in events]
-    scores = [e['impact_score'] for e in events]
+    titles = []
+    labels = []
+    for e in events:
+        title = e['title'][:20] + '...' if len(e['title']) > 20 else e['title']
+        direction = e.get('impact_direction', '中性')
+        level = e.get('impact_level', '低')
+        labels.append(f"{direction}({level})")
+        titles.append(title)
+    
+    direction_map = {'利多': 1, '利空': -1, '中性': 0}
+    level_map = {'高': 1.0, '中': 0.6, '低': 0.3}
+    
+    scores = []
+    for e in events:
+        d = direction_map.get(e.get('impact_direction'), 0)
+        l = level_map.get(e.get('impact_level'), 0.3)
+        scores.append(d * l)
 
     colors = ['#2ecc71' if s > 0 else '#e74c3c' if s < 0 else '#95a5a6' for s in scores]
 
-    fig, ax = plt.subplots(figsize=(10, 8))
+    fig, ax = plt.subplots(figsize=(12, 8))
     bars = ax.barh(range(len(titles)), scores, color=colors, edgecolor='white')
 
     ax.set_yticks(range(len(titles)))
-    ax.set_yticklabels(titles, fontsize=9)
-    ax.set_xlabel('Impact Score', fontsize=12)
-    ax.set_title('Top 10 Events by Impact Score', fontsize=14, fontweight='bold')
+    ax.set_yticklabels([f"{t}\n({l})" for t, l in zip(titles, labels)], fontsize=8)
+    ax.set_xlabel('Impact Score (Direction × Level)', fontsize=11)
+    ax.set_title('Top 10 Events by Impact Score\n(利多(高)=1.0, 利空(高)=-1.0)', fontsize=13, fontweight='bold')
     ax.axvline(x=0, color='black', linewidth=0.5)
+    ax.set_xlim(-1.2, 1.2)
     ax.invert_yaxis()
 
     plt.tight_layout()
